@@ -1,0 +1,14 @@
+# Virtual environments
+.venv/
+.venv-pypi/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Local model checkpoints & OS files
+*.pth
+.DS_Store
